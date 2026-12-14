@@ -1,0 +1,6 @@
+{
+  "name": "Construction du Prix de Vente",
+  "description": "Application pédagogique pour s'entraîner aux calculs de la construction du prix de vente, de la marge, de la TVA et des coefficients multiplicateurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
